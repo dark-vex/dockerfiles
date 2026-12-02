@@ -1,5 +1,5 @@
 FROM alpine:latest
-LABEL maintainer="Johannes Schickling <schickling.j@gmail.com>"
+LABEL maintainer="Daniele De Lorenzi <2905124+dark-vex@users.noreply.github.com>"
 
 ADD install.sh install.sh
 RUN sh install.sh && rm install.sh
